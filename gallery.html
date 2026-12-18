@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | GYMSHARK</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+<header class="site-header">
+
+    <a class="logo" href="index.html">GYMSHARK.</a>
+
+    <nav class="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="content_coming_soon.html">Equipment</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="links.html">Resources</a>
+    </nav>
+
+</header>
+<main>
+    <section class="page-heading container">
+        <p class="eyebrow">01 / VISUAL GALLERY</p>
+        <h1>See the<br>details.</h1>
+        <p>A visual collection of equipment, sportswear and training spaces.</p>
+    </section>
+    <section class="section container">
+        <p class="eyebrow">02 / EXPLORE BY CATEGORY</p>
+        <input type="radio" name="gallery-filter" id="gallery-all" checked hidden>
+        <input type="radio" name="gallery-filter" id="gallery-strength" hidden>
+        <input type="radio" name="gallery-filter" id="gallery-clothing" hidden>
+        <input type="radio" name="gallery-filter" id="gallery-accessories" hidden>
+        <div class="filter-options">
+            <label for="gallery-all">All</label>
+            <label for="gallery-strength">Strength</label>
+            <label for="gallery-clothing">Apparel</label>
+            <label for="gallery-accessories">Accessories</label>
+        </div>
+        <input type="checkbox" id="open-lightbox" class="lightbox-toggle">
+        <div class="lightbox">
+            <div class="lightbox-content">
+                <div class="visual"><img src="img/logo.jpg" alt="Gym interior"></div>
+                <p>Gym equipment and training environment.</p>
+                <label for="open-lightbox" class="close-lightbox">CLOSE ×</label>
+            </div>
+        </div>
+        <div class="gallery-grid">
+            <label for="open-lightbox" class="gallery-item strength">
+                <div class="visual"><img src="img/equipments.webp" alt="Barbell and weight plates"></div>
+                <p>01 / Barbells and plates</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item strength">
+                <div class="visual"><img src="img/gym-interior.webp" alt="Strength training area"></div>
+                <p>02 / Strength area</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item clothing">
+                <div class="visual"><img src="img/gymshark-athlete.webp" alt="Male athlete wearing sportswear"></div>
+                <p>03 / Sportswear</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item clothing">
+                <div class="visual"><img src="img/female-athlete-02.webp" alt="Female athlete wearing red sportswear"></div>
+                <p>04 / Training apparel</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item accessory">
+                <div class="visual"><img src="img/gym accesorys.jpg" alt="Gym equipment close-up"></div>
+                <p>05 / Accessories</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item accessory">
+                <div class="visual"><img src="img/gymsharkspaces.jpg" alt="Gymshark store in Miami"></div>
+                <p>06 / Gymshark spaces</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item clothing">
+                <div class="visual"><img src="img/model-training.webp" alt="Female athlete in black training apparel"></div>
+                <p>07 / Athlete collection</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item strength">
+                <div class="visual"><img src="img/gymshark-comunity.jpg" alt="Gymshark community and brand location"></div>
+                <p>08 / Gymshark community</p>
+            </label>
+            <label for="open-lightbox" class="gallery-item clothing">
+                <div class="visual"><img src="img/training sessions.jpg" alt="Athlete training in a gym"></div>
+                <p>09 / Training session</p>
+            </label>
+        </div>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="footer-content">
+        <div><a class="logo" href="index.html">GYMSHARK.</a><p>Train. Improve. Repeat.</p></div>
+        <div><p><strong>CREATORS:</strong> Ivan Zahanets / Adrian Anguera Martínez </p><p><strong>EMAIL:</strong> gymshark@gmail.com</p></div>
+    </div>
+    <p class="footer-note">Independent academic project. This is not an official website and is not affiliated with Gymshark.</p>
+</footer>
+</body>
+</html>
